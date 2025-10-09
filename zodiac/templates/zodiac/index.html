@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Estoy en el index</p>
+   <!--<p>{{mensaje}}</p> 
+    esto es un comentario
+   <p>{{mensaje2}}</p> 
+   <p>{{signos}}</p> 
+   -->
+
+
+   <ul>
+       {% for signo in signos %}
+           <li><a  href="{% url "get-by-name" signo %}">{{signo}}</a></li>          
+       {%endfor%}
+
+       </ul>
+
+   
+</body>
+</html>
